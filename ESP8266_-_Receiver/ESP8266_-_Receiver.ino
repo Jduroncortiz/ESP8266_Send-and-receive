@@ -33,8 +33,8 @@
 #include <ESP8266WebServer.h>
 #include <ESP8266mDNS.h>
 
-const char *ssid = "WTS-Guest";
-const char *password = "SU2017EZ";
+const char *ssid = "YOUR_WIFI_SSID";
+const char *password = "YOUR_WIFI_PASSWORD";
 String inputString = "";         // a String to hold incoming data
 bool stringComplete = false;  // whether the string is complete
 long valuesArray1[100] = {0};

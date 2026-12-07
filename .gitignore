@@ -1,0 +1,16 @@
+# Arduino / ESP8266 build artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Local Wi-Fi / secrets override headers
+secrets.h
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
