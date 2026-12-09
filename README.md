@@ -24,6 +24,12 @@ Two-node embedded firmware prototype pairing an **analog acquisition sender** wi
    - Connects to Wi-Fi, registers `http://esp8266.local` via mDNS, and sends `"START_OK"` over UART to start acquisition.
    - Parses incoming 100-sample frames, logs individual values and the batch mean (`Media`) to Serial, and renders a live 1020×220 SVG polyline waveform at `/test.svg` embedded inside an auto-refreshing (5 s) HTML page at `/`.
 
+### Live `/test.svg` Waveform Output (`drawGraph()`)
+
+Sample 100-point analog step-response burst (`analogRead(A0) / 4`, ~55 ms sample interval over a ~5.5 s window) rendered using the exact `1020×220` SVG vector generator served by `drawGraph()` on the ESP8266:
+
+![Sample ESP8266 Live SVG Waveform Output](docs/sample-waveform.svg)
+
 ---
 
 ## Setup & Usage
